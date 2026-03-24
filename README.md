@@ -2,21 +2,6 @@
 
 A simple, responsive portfolio website for Jānis Meškovskis built with plain HTML, CSS, and JavaScript.
 
-## Project Structure
-
-```text
-project/
-|
-|-- index.html
-|-- assets/
-|   |-- css/
-|   |   `-- style.css
-|   |-- js/
-|   |   `-- script.js
-|   `-- img/
-|       `-- profile-placeholder.svg
-`-- README.md
-```
 
 ## How to Run Locally
 
@@ -40,8 +25,3 @@ Then open:
 http://localhost:8000
 ```
 
-## Notes
-
-- The website uses a dark, clean, minimal design.
-- The layout is responsive for desktop and phone screens.
-- Hover effects are included for buttons, links, and cards.
