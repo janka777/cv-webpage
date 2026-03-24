@@ -1,0 +1,369 @@
+:root {
+    --bg: #0a0f1a;
+    --bg-soft: #111827;
+    --panel: rgba(17, 24, 39, 0.82);
+    --panel-strong: #0f172a;
+    --text: #f3f4f6;
+    --muted: #94a3b8;
+    --line: rgba(148, 163, 184, 0.18);
+    --accent: #60a5fa;
+    --accent-soft: rgba(96, 165, 250, 0.16);
+    --shadow: 0 18px 50px rgba(0, 0, 0, 0.28);
+    --radius-lg: 26px;
+    --radius-md: 18px;
+    --radius-sm: 14px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Manrope", sans-serif;
+    background:
+        radial-gradient(circle at top right, rgba(96, 165, 250, 0.16), transparent 26%),
+        linear-gradient(180deg, #060b13 0%, #0a0f1a 100%);
+    color: var(--text);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.page-glow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(56, 189, 248, 0.08), transparent 30%),
+        radial-gradient(circle at 80% 10%, rgba(96, 165, 250, 0.12), transparent 22%);
+    z-index: 0;
+}
+
+.sidebar {
+    position: fixed;
+    top: 24px;
+    left: 24px;
+    width: 280px;
+    z-index: 2;
+}
+
+.sidebar-card,
+.card {
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    background: var(--panel);
+    backdrop-filter: blur(16px);
+    box-shadow: var(--shadow);
+}
+
+.sidebar-card {
+    padding: 24px;
+}
+
+.sidebar-label,
+.eyebrow {
+    margin: 0 0 10px;
+    color: var(--accent);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+}
+
+.sidebar-card h2,
+.hero-content h1,
+.section-heading h2,
+.timeline-item h3 {
+    margin: 0;
+}
+
+.sidebar-role,
+.subtitle,
+.section-text,
+.timeline-item p,
+.project-list li {
+    color: var(--muted);
+}
+
+.sidebar-role {
+    margin: 8px 0 20px;
+    line-height: 1.6;
+}
+
+.sidebar-info {
+    display: grid;
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.sidebar-info p {
+    margin: 0;
+    display: grid;
+    gap: 4px;
+}
+
+.sidebar-info span,
+.contact-item span {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.sidebar-button,
+.primary-button,
+.secondary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    padding: 12px 18px;
+    font-weight: 700;
+    transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.sidebar-button,
+.primary-button {
+    background: var(--accent);
+    color: #08111f;
+}
+
+.secondary-button {
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--text);
+}
+
+.sidebar-button:hover,
+.primary-button:hover,
+.secondary-button:hover,
+.skill-tag:hover,
+.contact-item:hover {
+    transform: translateY(-2px);
+}
+
+.secondary-button:hover,
+.contact-item:hover {
+    border-color: rgba(96, 165, 250, 0.35);
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.container {
+    position: relative;
+    z-index: 1;
+    width: calc(100% - 352px);
+    margin: 24px 24px 24px 328px;
+    padding-left: 0;
+}
+
+.card {
+    padding: 30px;
+    margin-bottom: 24px;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 32px;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 24px;
+    border: 1px solid var(--line);
+    background: linear-gradient(180deg, #111827 0%, #1e293b 100%);
+}
+
+.subtitle {
+    margin: 10px 0 18px;
+    font-size: 1.05rem;
+}
+
+.intro {
+    max-width: 60ch;
+    margin: 0;
+    color: #dbe4f0;
+    line-height: 1.8;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.section-heading {
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    font-size: clamp(1.55rem, 2vw, 2rem);
+}
+
+.section-text {
+    margin: 0;
+    line-height: 1.8;
+    max-width: 70ch;
+}
+
+.timeline {
+    display: grid;
+    gap: 18px;
+}
+
+.timeline-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 18px 0;
+    border-top: 1px solid var(--line);
+}
+
+.timeline-item:first-child {
+    border-top: 0;
+    padding-top: 0;
+}
+
+.timeline-item h3 {
+    margin-bottom: 8px;
+    font-size: 1.08rem;
+}
+
+.timeline-item p {
+    margin: 0;
+    line-height: 1.7;
+}
+
+.timeline-item span {
+    white-space: nowrap;
+    color: var(--accent);
+    font-weight: 700;
+}
+
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-tag {
+    padding: 12px 16px;
+    border-radius: 999px;
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    color: #dce6f3;
+    transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.skill-tag:hover {
+    border-color: rgba(96, 165, 250, 0.35);
+    background: var(--accent-soft);
+}
+
+.project-list {
+    margin: 0;
+    padding-left: 20px;
+    display: grid;
+    gap: 10px;
+}
+
+.project-list li {
+    line-height: 1.7;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.contact-item {
+    padding: 18px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--line);
+    background: var(--panel-strong);
+    display: grid;
+    gap: 8px;
+    transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.contact-item strong {
+    font-size: 1.02rem;
+}
+
+@media (max-width: 980px) {
+    .sidebar {
+        position: static;
+        width: min(100% - 32px, 920px);
+        margin: 16px auto 0;
+    }
+
+    .container {
+        width: min(100% - 32px, 920px);
+        margin: 16px auto 24px;
+        padding-left: 0;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image {
+        max-width: 220px;
+    }
+}
+
+@media (max-width: 700px) {
+    .card,
+    .sidebar-card {
+        padding: 22px;
+        border-radius: 22px;
+    }
+
+    .container,
+    .sidebar {
+        width: min(100% - 20px, 700px);
+    }
+
+    .timeline-item,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline-item {
+        display: grid;
+    }
+
+    .timeline-item span {
+        white-space: normal;
+    }
+
+    .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .primary-button,
+    .secondary-button,
+    .sidebar-button {
+        width: 100%;
+    }
+}
